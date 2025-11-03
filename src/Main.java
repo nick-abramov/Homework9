@@ -38,10 +38,12 @@ public class Main {
 
         int [] inputArray2 = {60000, 55000, 65000, 70000, 50000};
         double [] outputArray2 = new double[5];
-        double tax =0;
-        for (int i = 0; i < inputArray2.length ; i++) {
-            tax = inputArray2[i] * 0.13;
+        int i = 0;
+        for (double tax : inputArray2) {
+            tax = tax * 0.13;
             outputArray2 [i] = tax;
+            i++;
+
         }
         System.out.println(Arrays.toString(inputArray2));
         System.out.println(Arrays.toString(outputArray2));
@@ -69,30 +71,30 @@ public class Main {
         System.out.println(" Задача 4 ");
 
         int [] inputArray4 = {46, 67, -54, 0, 47};
-        boolean outputArray4 = true;
+        boolean [] outputArray4 = new boolean[1];
         for ( int balance : inputArray4) {
             if (balance >= 0) {
-                outputArray4 = true;
+                outputArray4 [0] = true;
             } else {
-                outputArray4 = false;
+                outputArray4 [0] = false;
                 break;
             }
         }
         System.out.println(Arrays.toString(inputArray4));
-        System.out.println(outputArray4);
+        System.out.println(Arrays.toString(outputArray4));
 
 
 
         System.out.println(" Задача 5 ");
         int [] inputArray5 ={404, 577537, 0, -3453, 70707};
-        int outputArray5 = 0;
+        int [] outputArray5 = new int[1];
         for (int sum : inputArray5){
             if (sum > 0){
-                outputArray5++;
+                outputArray5[0]++;
             }
         }
         System.out.println(Arrays.toString(inputArray5));
-        System.out.println(outputArray5);
+        System.out.println(Arrays.toString(outputArray5));
 
 
 
